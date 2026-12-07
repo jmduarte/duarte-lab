@@ -61,13 +61,37 @@
   links:
   - label: Paper
     url: https://arxiv.org/abs/2610.15919
-    text: arXiv:2610.15919
+    text: arXiv:2610.15919 (accepted to NeurIPS 2026)
   - label: Preliminary version
     url: https://arxiv.org/abs/2509.07486
     text: arXiv:2509.07486 (ML4PS Workshop at NeurIPS 2025)
   - label: Code
     url: https://github.com/zichunhao/RINO
     text: https://github.com/zichunhao/RINO
+- arxiv: '2610.02701'
+  title: Conditional Capacity and Routing in Mixture-of-Experts Particle Transformers
+  image: moe_transformer_block.png
+  image_width: 500
+  abstract: >-
+    Mixture-of-Experts (MoE) models can increase parameter capacity without proportionally increasing
+    active computation, but it is unclear how this trade-off behaves in particle-physics transformers.
+    We study dense and MoE Particle Transformers on 188-class JetClass-II, varying expert count, routing
+    capacity, top-K, and auxiliary loss. We find that, when token dropping is avoided, top-1 MoE models
+    improve over the dense baseline at nearly unchanged nominal forward compute, while further increasing
+    the number of stored experts produces little additional accuracy gain. Activating multiple experts
+    per token yields additional predictive improvements at higher computational cost. Routing analyses
+    show that expert assignments become more strongly associated with particle identity and kinematics
+    in some configurations, but this structure does not increase monotonically with classification performance.
+    These results highlight the need to distinguish stored parameter capacity, active computation, routing
+    capacity, and routing organization when evaluating sparse expert models for jet classification. Code
+    and experiment configurations are available at https://github.com/kpendiyala/MPT.
+  links:
+  - label: Paper
+    url: https://arxiv.org/abs/2610.02701
+    text: arXiv:2610.02701 (ML4PS Workshop 2026)
+  - label: Code
+    url: https://github.com/kpendiyala/MPT
+    text: https://github.com/kpendiyala/MPT
 - arxiv: '2607.05145'
   title: Search for nonresonant triple Higgs boson production in the final state with six bottom quarks
     in proton-proton collisions at \(\sqrt{s}\) = 13 TeV
@@ -109,7 +133,7 @@
   links:
   - label: Paper
     url: https://arxiv.org/abs/2607.19750
-    text: arXiv:2607.19750
+    text: arXiv:2607.19750 (ICHEP 2026 proceedings)
   - label: Code
     url: https://github.com/hftsoi/symbolfit
     text: https://github.com/hftsoi/symbolfit
@@ -224,7 +248,7 @@
   links:
   - label: Paper
     url: https://arxiv.org/abs/2605.16138
-    text: arXiv:2605.16138
+    text: arXiv:2605.16138 (AutoML 2026, ABCD Track)
   - label: Preliminary version
     url: https://arxiv.org/abs/2512.15998
     text: arXiv:2512.15998 (ML4PS Workshop at NeurIPS 2025)
@@ -256,7 +280,7 @@
   links:
   - label: Paper
     url: https://arxiv.org/abs/2604.27044
-    text: arXiv:2604.27044
+    text: arXiv:2604.27044 (accepted by Phys. Rev. D)
   - label: Figures
     url: http://cms-results.web.cern.ch/cms-results/public-results/publications/HIG-24-010
     text: http://cms-results.web.cern.ch/cms-results/public-results/publications/HIG-24-010
@@ -312,7 +336,88 @@
   - label: Figures
     url: https://cms-results.web.cern.ch/cms-results/public-results/publications/HIG-24-008
     text: https://cms-results.web.cern.ch/cms-results/public-results/publications/HIG-24-008
+- arxiv: '2603.21965'
+  title: Search for low-mass vector and scalar resonances decaying into a quark-antiquark pair in proton-proton
+    collisions at \(\sqrt{s}\) = 13 TeV
+  image: CMS-EXO-24-007_Figure_002-a.png
+  image_width: 500
+  abstract: >-
+    A search for resonances with masses from 50 to 300 GeV decaying into a quark-antiquark pair is presented.
+    The search uses proton-proton collision data at \(\sqrt{s}\) = 13 TeV collected by the CMS experiment
+    at the CERN LHC in 2016\(-\)2018, corresponding to an integrated luminosity of 13 fb\(^{-1}\). Two
+    coupling scenarios are considered, with the resonances coupled either equally to all flavors of quarks
+    or preferentially to bottom quarks. The search targets resonances produced in association with hard
+    initial-state radiation, resulting in a large-radius jet with a two-pronged substructure. The ParticleNet
+    algorithm is used to distinguish resonance decays to bottom quark pairs from lighter quark pairs and
+    to suppress background processes. The invariant jet mass spectrum is scrutinized for peaking excesses
+    over a falling background. No evidence for such resonances is observed. Limits are set on the couplings
+    of new scalar and vector resonances to quarks, representing the most stringent limits to date in the
+    mass range of 50\(-\)250 GeV.
+  links:
+  - label: Paper
+    url: https://arxiv.org/abs/2603.21965
+    text: arXiv:2603.21965
+  - label: Figures
+    url: https://cms-results.web.cern.ch/cms-results/public-results/publications/EXO-24-007
+    text: https://cms-results.web.cern.ch/cms-results/public-results/publications/EXO-24-007
+- arxiv: '2602.00273'
+  doi: 10.1007/JHEP08(2026)050
+  title: Search for heavy scalar resonances decaying to Lorentz-boosted Higgs and Higgs-like bosons in
+    the \(\mathrm{b\bar{b}}\)4q final state at \(\sqrt{s}\) = 13 TeV
+  image: CMS-B2G-23-007_Figure_001.png
+  image_width: 500
+  abstract: >-
+    A search is performed for a heavy scalar resonance X decaying to a Higgs boson (H) and a Higgs-like
+    scalar boson (Y) in the two bottom quark (H \(\to\[\mathrm{b\bar{b}}\)) and four quark (Y \(\to\)
+    VV \(\to\) 4q) final state, where V denotes a W or Z boson. Masses of the X between 900 and 4000 GeV
+    and the Y between 60 and 2800 GeV are considered. The search is performed in data collected by the
+    CMS experiment at the CERN LHC from proton-proton collisions at 13 TeV center-of-mass energy, with
+    a data set corresponding to a total integrated luminosity of 138 fb\(^{-1}\). It targets the Lorentz-boosted
+    regime, in which the products of the H \(\to\]\mathrm{b\bar{b}}\) decay can be reconstructed as a
+    single large-area jet, and those from the Y \(\to\) VV \(\to\) 4q decay as either one Y \(\to\) 4q
+    or two V to \(\mathrm{q\bar{q}}\) jets. Jet identification and mass reconstruction exploit machine-learning
+    tools, including a novel attention-based "particle transformer" for Y \(\to\) 4q identification. No
+    significant excess is observed in the data above the standard model background expectation. Upper
+    limits on the product of production cross section and branching fraction as low as 0.2 fb are derived
+    at 95% confidence level for various mass hypotheses. This is the first search at the LHC for scalar
+    resonances in the all-hadronic \(\mathrm{b\bar{b}}\)VV decay channel.
+  links:
+  - label: Paper
+    url: https://doi.org/10.1007/JHEP08(2026)050
+    text: J. High Energy Phys. 08, 050 (2026)
+  - label: Figures
+    url: https://cms-results.web.cern.ch/cms-results/public-results/publications/B2G-23-007
+    text: https://cms-results.web.cern.ch/cms-results/public-results/publications/B2G-23-007
+- arxiv: '2601.17554'
+  doi: 10.1140/epjc/s10052-026-15754-5
+  title: Full event interpretation with machine-learning-based particle-flow reconstruction in the CMS
+    detector
+  image: CMS-PFT-25-001_Figure_009-a.png
+  image_width: 500
+  abstract: >-
+    The particle-flow (PF) algorithm constructs a global description of each particle collision by producing
+    a comprehensive list of final-state particles, and is central to event reconstruction in the CMS experiment
+    at the CERN LHC. The existing PF implementation relies on physics-motivated heuristics and assumptions
+    that can be replaced by machine-learning (ML) models trained directly on simulated data and naturally
+    suited to modern graphics processing units (GPUs). A state-of-the-art ML-based PF (MLPF) reconstruction
+    algorithm, implemented within the CMS software framework, is presented. The MLPF algorithm performs
+    a learnable full-event reconstruction on GPUs, generalizes across detector conditions and collision
+    energies, and replaces multiple modular reconstruction steps with a single unified model. Physics
+    performance comparable to standard PF reconstruction is achieved in both simulation and data, with
+    improved jet energy resolution and inference time. In simulated top quark-antiquark events under LHC
+    Run-3 (2023\(-\)2024) conditions, the jet energy resolution improves by 10\(-\)20% for jets with transverse
+    momentum between 30\(-\)100 GeV. Inference time is evaluated using simulated multijet events, with
+    a median of 20 ms per event on an Nvidia L4 GPU, compared to approximately 110 ms for the standard
+    CMS PF reconstruction.
+  links:
+  - label: Paper
+    url: https://doi.org/10.1140/epjc/s10052-026-15754-5
+    text: Eur. Phys. J. C 86, 1025 (2026)
+  - label: Figures
+    url: https://cms-results.web.cern.ch/cms-results/public-results/publications/PFT-25-001
+    text: https://cms-results.web.cern.ch/cms-results/public-results/publications/PFT-25-001
 - arxiv: '2512.01463'
+  doi: 10.1145/3801979
   title: 'hls4ml: A Flexible, Open-Source Platform for Deep Learning Acceleration on Reconfigurable Hardware'
   image: hls4ml_platform_internal_structure.png
   image_width: 500
@@ -329,8 +434,8 @@
     together with selected performance results.
   links:
   - label: Paper
-    url: https://arxiv.org/abs/2512.01463
-    text: arXiv:2512.01463
+    url: https://doi.org/10.1145/3801979
+    text: ACM Trans. Reconfigurable Technol. Syst. 19, 19 (2026)
   - label: Code
     url: https://github.com/fastmachinelearning/hls4ml
     text: https://github.com/fastmachinelearning/hls4ml
@@ -404,6 +509,58 @@
   - label: Code
     url: https://github.com/aaronw5/SAL-T4HEP
     text: https://github.com/aaronw5/SAL-T4HEP
+- arxiv: '2510.07527'
+  doi: 10.1088/1361-6471/ae8ff1
+  title: Combination of searches for nonresonant Higgs boson pair production in proton-proton collisions
+    at \(\sqrt{s}\)= 13 TeV
+  image: CMS-HIG-20-011_Figure_013-a.png
+  image_width: 500
+  abstract: >-
+    This paper presents a combination of searches for the nonresonant production of Higgs boson pairs
+    (HH) in proton-proton collisions at a centre-of-mass energy of 13 TeV. The data set was collected
+    by the CMS experiment at the LHC from 2016 to 2018 and corresponds to a total integrated luminosity
+    of 138 fb\(^{-1}\). The observed (expected) upper limit on the inclusive HH production cross section
+    relative to the standard model (SM) prediction is found to be 3.5 (2.5). Assuming all other Higgs
+    boson couplings are equal to their SM values, the Higgs boson trilinear self-coupling modifier \(κ_λ
+    = λ_3/λ_{3}^\text{SM}\) is constrained in the range \(-\)1.35 \(\leq\[κ_λ\]\leq\) 6.37 at 95% confidence
+    level. Similarly, for the coupling modifier \(κ_{2\mathrm{V}}\), which governs the interaction between
+    two vector bosons and two Higgs bosons, we have excluded \(κ_{2\mathrm{V}}\) = 0 at more than 5 standard
+    deviations for all values of \(κ_λ\). At 95% confidence level assuming other couplings are equal to
+    their SM values, \(κ_{2\mathrm{V}}\) is constrained in the range 0.64 \(\leq\) \(κ_{2\mathrm{V}}\)
+    \(\leq\) 1.40. This work also studies HH production in several new physics scenarios, using the Higgs
+    effective field theory (HEFT) framework. The HEFT framework is further exploited to study various
+    ultraviolet complete models with an extended Higgs sector and set constraints on specific parameters.
+    An extrapolation of the results to the integrated luminosity expected after the high-luminosity upgrade
+    of the LHC is reported as well.
+  links:
+  - label: Paper
+    url: https://doi.org/10.1088/1361-6471/ae8ff1
+    text: J. Phys. G 53, 095001 (2026)
+  - label: Figures
+    url: https://cms-results.web.cern.ch/cms-results/public-results/publications/HIG-20-011
+    text: https://cms-results.web.cern.ch/cms-results/public-results/publications/HIG-20-011
+- arxiv: '2508.06363'
+  doi: 10.1103/7ldn-snzn
+  title: Search for b hadron decays to long-lived particles in the CMS endcap muon detectors
+  image: CMS-EXO-24-004_Figure_002.png
+  image_width: 500
+  abstract: >-
+    A search for long-lived particles originating from the decay of b hadrons produced in proton-proton
+    collisions with a center-of-mass energy of 13 TeV at the LHC is presented. The analysis is performed
+    on a data set recorded in 2018, corresponding to an integrated luminosity of 41.6 fb\(^{-1}\). Interactions
+    of the long-lived particles in the CMS endcap muon system would create hadronic or electromagnetic
+    showers, producing clusters of detector hits. Selected events contain at least one such high-multiplicity
+    cluster in the muon endcaps and require the presence of a displaced muon. The most stringent upper
+    limits to date on the branching fraction \(\mathcal{B}\)(B \(\to\) K\(Φ\)), where the long-lived particle
+    \(Φ\) decays to a pair of hadrons, are obtained for \(Φ\) masses of 0.3\(-\)3.0 GeV and \(Φ\) mean
+    proper decay lengths in the range of 1\(-\)500 cm.
+  links:
+  - label: Paper
+    url: https://doi.org/10.1103/7ldn-snzn
+    text: Phys. Rev. D 113, 012009 (2026)
+  - label: Figures
+    url: https://cms-results.web.cern.ch/cms-results/public-results/publications/EXO-24-004
+    text: https://cms-results.web.cern.ch/cms-results/public-results/publications/EXO-24-004
 - arxiv: '2506.20657'
   doi: 10.1145/3708035.3736049
   title: 'SuperSONIC: Cloud-Native Infrastructure for ML Inferencing'
@@ -551,7 +708,7 @@
   links:
   - label: Paper
     url: https://arxiv.org/abs/2412.05333
-    text: arXiv:2412.05333
+    text: arXiv:2412.05333 (ML4PS Workshop at NeurIPS 2024)
   - label: Code
     url: https://github.com/ucsd-hep-ex/J-JEPA
     text: https://github.com/ucsd-hep-ex/J-JEPA
@@ -574,7 +731,7 @@
   links:
   - label: Paper
     url: https://arxiv.org/abs/2412.03673
-    text: arXiv:2412.03673
+    text: arXiv:2412.03673 (ML4PS Workshop at NeurIPS 2024)
   - label: Code
     url: https://github.com/aaronw5/Interpreting-Transformers-for-Jet-Tagging
     text: https://github.com/aaronw5/Interpreting-Transformers-for-Jet-Tagging
@@ -597,7 +754,7 @@
   links:
   - label: Paper
     url: https://arxiv.org/abs/2408.09343
-    text: arXiv:2408.09343
+    text: arXiv:2408.09343 (ACAT 2024)
   - label: Code
     url: https://github.com/JavierZhao/JetCLR
     text: https://github.com/JavierZhao/JetCLR
@@ -648,8 +805,8 @@
     advancement in geometric deep learning and large-scale scientific data processing.
   links:
   - label: Paper
-    url: https://arxiv.org/abs/2402.12535
-    text: arXiv:2402.12535
+    url: https://proceedings.mlr.press/v235/miao24b.html
+    text: ICML 2024, PMLR 235, 35546 (2024)
   - label: Code
     url: https://github.com/Graph-COM/HEPT
     text: https://github.com/Graph-COM/HEPT
@@ -709,7 +866,7 @@
   links:
   - label: Paper
     url: https://arxiv.org/abs/2312.04757
-    text: arXiv:2312.04757
+    text: arXiv:2312.04757 (ML4PS Workshop at NeurIPS 2023)
   - label: Code
     url: https://github.com/rkansal47/MPGAN/tree/igapt
     text: https://github.com/rkansal47/MPGAN/tree/igapt
@@ -789,7 +946,7 @@
   links:
   - label: Paper
     url: https://arxiv.org/abs/2211.09912
-    text: arXiv:2211.09912
+    text: arXiv:2211.09912 (ML4PS Workshop at NeurIPS 2022)
   - label: Code
     url: https://github.com/farakiko/xai4hep
     text: https://github.com/farakiko/xai4hep
@@ -905,7 +1062,7 @@
   links:
   - label: Paper
     url: https://arxiv.org/abs/2111.12840
-    text: arXiv:2111.12840
+    text: arXiv:2111.12840 (ML4PS Workshop at NeurIPS 2021)
   - label: Code
     url: https://github.com/faroukmokhtar/particleflow
     text: https://github.com/faroukmokhtar/particleflow
@@ -923,7 +1080,7 @@
   links:
   - label: Paper
     url: https://arxiv.org/abs/2111.12849
-    text: arXiv:2111.12849
+    text: arXiv:2111.12849 (ML4PS Workshop at NeurIPS 2021)
   - label: Code
     url: https://github.com/ucsd-hep-ex/GraphAE
     text: https://github.com/ucsd-hep-ex/GraphAE
@@ -1081,7 +1238,7 @@
   links:
   - label: Paper
     url: https://arxiv.org/abs/2103.05579
-    text: arXiv:2103.05579
+    text: arXiv:2103.05579 (tinyML Research Symposium 2021)
   - label: Code
     url: https://github.com/fastmachinelearning/hls4ml
     text: https://github.com/fastmachinelearning/hls4ml
@@ -1170,7 +1327,7 @@
   links:
   - label: Paper
     url: https://arxiv.org/abs/2012.01563
-    text: arXiv:2012.01563
+    text: arXiv:2012.01563 (ML4PS Workshop at NeurIPS 2020)
   - label: Code
     url: https://github.com/vesal-rm/hls4ml/tree/graph_pipeline/example-prjs/graph
     text: https://github.com/vesal-rm/hls4ml/tree/graph_pipeline/example-prjs/graph
@@ -1200,7 +1357,7 @@
   links:
   - label: Paper
     url: https://arxiv.org/abs/2012.00173
-    text: arXiv:2012.00173
+    text: arXiv:2012.00173 (ML4PS Workshop at NeurIPS 2020)
   - label: Code
     url: https://github.com/rkansal47/graph-gan
     text: https://github.com/rkansal47/graph-gan
