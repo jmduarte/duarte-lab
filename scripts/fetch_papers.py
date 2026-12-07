@@ -98,8 +98,15 @@ def pick_abstract(meta: dict) -> str | None:
 
 
 def pick_title(meta: dict) -> str | None:
+    """Prefer arXiv's title: once a paper is published, INSPIRE may list the
+    publisher's version first, and APS titles there carry raw MathML markup."""
     titles = meta.get('titles') or []
-    return titles[0].get('title') if titles else None
+    if not titles:
+        return None
+    for t in titles:
+        if t.get('source', '').lower() == 'arxiv' and t.get('title'):
+            return t['title']
+    return titles[0].get('title')
 
 
 def load():
